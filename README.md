@@ -104,6 +104,7 @@ Models that ship as research artifacts or first-party products, generally access
 - [Hugging Face Inference Providers](https://huggingface.co/inference-api) — Hosted inference for open video models.
 - [NVIDIA NIM](https://build.nvidia.com/stabilityai/stable-video-diffusion) — Containerized inference microservices including Stable Video Diffusion.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) — Unified gateway for routing and observability across model providers.
+- [Giky API](https://gikyapi.com/) — Hosted REST API for submitting text-to-video and image-to-video jobs and retrieving the generated clips asynchronously.
 - [Google Vertex AI](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai) — Enterprise endpoint for Veo 3, Imagen 4, and Lyria 2.
 
 ## Open-Source Models
