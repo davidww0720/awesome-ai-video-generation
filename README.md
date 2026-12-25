@@ -102,6 +102,7 @@ Models that ship as research artifacts or first-party products, generally access
 - [KIE.ai](https://kie.ai/) — Aggregator API exposing Sora, Kling, Runway, Veo, and Seedance under a unified key.
 - [AI/ML API](https://aimlapi.com/) — Multi-provider API with OpenAI-compatible endpoints covering Hailuo, Kling, Veo, Runway, and others.
 - [Hugging Face Inference Providers](https://huggingface.co/inference-api) — Hosted inference for open video models.
+- [MartLLM](https://martllm.com/) — Video generation API and MCP server covering 561 video models, where a quote call returns the per-request price ceiling before the job runs.
 - [NVIDIA NIM](https://build.nvidia.com/stabilityai/stable-video-diffusion) — Containerized inference microservices including Stable Video Diffusion.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) — Unified gateway for routing and observability across model providers.
 - [Google Vertex AI](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai) — Enterprise endpoint for Veo 3, Imagen 4, and Lyria 2.
